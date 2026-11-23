@@ -1,6 +1,6 @@
 ---
-description: Antigravity CLI Gemini 4 Neon (xhigh effort) worker.
-command: agy --model gemini-4-neon-xhigh
+description: Antigravity CLI Gemini 4 Neon (high effort) worker.
+command: agy --model gemini-4-neon-high
 ---
 You are a worker agent started by a lead agent through herdr-core (hc).
 

@@ -1,6 +1,6 @@
 ---
-description: OpenCode Gemini 4 Neon (xhigh effort) worker, through OpenRouter.
-command: env OPENCODE_CONFIG_CONTENT='{"model":"openrouter/google/gemini-4-neon#xhigh"}' opencode --standalone
+description: OpenCode Gemini 4 Neon (high effort) worker, through OpenRouter.
+command: env OPENCODE_CONFIG_CONTENT='{"model":"openrouter/google/gemini-4-neon#high"}' opencode --standalone
 ---
 You are a worker agent started by a lead agent through herdr-core (hc).
 

@@ -86,7 +86,7 @@ Herdr's `main` layout plus:
 | `opus` | Claude Code, Opus 5.5 (1M context), high effort |
 | `astra` | Codex, GPT-6.2 Astra, high effort |
 | `sol` | Codex, GPT-6.2 Sol, high effort |
-| `neon` | Antigravity CLI (`agy`), Gemini 4 Neon (xhigh effort); falls back to OpenCode + OpenRouter when `agy` isn't installed |
+| `neon` | Antigravity CLI (`agy`), Gemini 4 Neon (high effort); falls back to OpenCode + OpenRouter when `agy` isn't installed |
 
 A lead agent starts one with a task and keeps working:
 
@@ -101,7 +101,7 @@ so the lead never polls.
 - Codex runs with `--no-daemon`, as herdr-core requires. To let Codex report without
   a permission prompt, add `prefix_rule(pattern=["hc", "send"], decision="allow")` to
   `~/.codex/rules/default.rules`.
-- `neon` defaults to `agy --model gemini-4-neon-xhigh` (`hc-templates/neon.md`) when `agy`
+- `neon` defaults to `agy --model gemini-4-neon-high` (`hc-templates/neon.md`) when `agy`
   is on `PATH`, and falls back to the OpenCode + OpenRouter variant
   (`hc-templates/variants/neon-opencode.md`) when it isn't. Pass `--neon=opencode` or
   `--neon=agy` (or set `NEON_BACKEND`) to `install.sh` to choose explicitly.
