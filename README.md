@@ -84,7 +84,7 @@ Herdr's `main` layout plus:
 | Template | Agent |
 |---|---|
 | `opus` | Claude Code, Opus 5.5 (1M context), high effort |
-| `astra` | Codex, GPT-6.2 Astra, high effort |
+| `astra` | Codex, GPT-6.3 Astra, high effort |
 | `sol` | Codex, GPT-6.2 Sol, high effort |
 | `neon` | Antigravity CLI (`agy`), Gemini 4 Neon (high effort); falls back to OpenCode + OpenRouter when `agy` isn't installed |
 
