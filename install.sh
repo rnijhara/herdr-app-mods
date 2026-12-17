@@ -77,7 +77,7 @@ done
 
 # Our layouts point at the *-synced mods, which mod-patches writes once one of them
 # is showing. Seed missing ones with Herdr's unpatched mods so nothing is blank.
-for m in workspace-status workspace-chrome tabs; do
+for m in workspace-status workspace-chrome tabs files; do
   if [ ! -e "$HOME_DIR/mods/$m-synced/main.js" ]; then
     mkdir -p "$HOME_DIR/mods/$m-synced"
     cp "$HOME_DIR/mods/$m/mod.json" "$HOME_DIR/mods/$m-synced/mod.json"

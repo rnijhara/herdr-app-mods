@@ -34,7 +34,7 @@ first: Herdr docks a folder it sees without one into the shown layout).
 | `cite` | Quote-reply across agents. Hold ⇧⌘ and drag over any terminal's text: a popup takes an optional note and the quote joins a numbered list in the **Citations** panel beside Files and Changes. Click a quote to jump back to it; **Send to** pastes the list into an agent's input without pressing Enter. **⌘⇧'** pastes into the focused terminal (needs `"cmd-shift-'": "cite.paste"` in `keys.json` `global`). The modifier is read by `modstate.c`, built with `cc` on first start (no permissions needed). Relies on copy-on-select, Herdr's default. |
 | `templates` | Dialog to browse, create, edit and delete `hc` worker templates in `~/.config/herdr-core/templates/*.md`. Shows live-parsed frontmatter (`command`, `description`), copies an example `hc run` command, edits raw Markdown with syntax highlighting (`⌘S` to save, compare-and-swap against external edits), and watches the folder for changes. Opened from **Templates** in the sidebar footer or `mod.open templates`. |
 | `tab-namer` | Names unnamed tabs: the agent's title, else the program and folder. Tabs you name are left alone; renaming one to "" hands it back. For Antigravity CLI (`agy`), configure its `title` setting (below). |
-| `mod-patches` | Keeps patched copies of three of Herdr's own mods current (below). |
+| `mod-patches` | Keeps patched copies of four of Herdr's own mods current (below). |
 
 ### tab-namer with Antigravity CLI (`agy`)
 
@@ -64,6 +64,7 @@ place can be left half-updated). Log: `~/.config/herdr-app/.mod-patches.log`.
 | `workspace-status` | `workspace-status-synced` | No "⌘⇧P commands" hint (the cup sits there) |
 | `workspace-chrome` | `workspace-chrome-synced` | **Templates** row instead of "Add machine" in the sidebar footer |
 | `tabs` | `tabs-synced` | A Citations button, with a count, for `cite` |
+| `files` | `files-synced` | Word wrap on in the file preview |
 
 The patches are `PATCHES` in `mods/mod-patches/main.js`. Change Herdr's mods only there.
 

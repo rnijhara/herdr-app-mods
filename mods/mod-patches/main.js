@@ -1,4 +1,4 @@
-// Keeps three of Herdr's own mods current with our small changes applied.
+// Keeps four of Herdr's own mods current with our small changes applied.
 // On every start it regenerates mods/<to>/ from Herdr's latest mods/<from>/
 // plus the patch, so Herdr's fixes to those mods still reach us. The
 // herdr-plus layout points its blocks at the generated copies.
@@ -46,6 +46,15 @@ const PATCHES = [
         `      .when(enabled.includes("changes"), el => el.child(panelButton("changes", "Changes", "mods/changes/changes.svg")))\n      .when(enabled.includes("cite"), el => el.child(panelButton("cite", cites ? \`Citations \${cites}\` : "Citations", "mods/cite/quote.svg")))`,
       ],
     ],
+  },
+  {
+    from: "files",
+    to: "files-synced",
+    why: "word wrap on in the file preview",
+    replace: [[
+      `        this.code = EditorState.new({ language: LANG[ext] ?? ext, readonly: true,`,
+      `        this.code = EditorState.new({ language: LANG[ext] ?? ext, readonly: true, soft_wrap: true,`,
+    ]],
   },
 ];
 
